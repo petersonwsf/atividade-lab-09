@@ -1,0 +1,17 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(26, 145, 214);
+    padding: .5em 2em;
+    margin-bottom: 3em;
+}
+
+.header > * {
+    color: #fff;
+}
+
+.infos {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}

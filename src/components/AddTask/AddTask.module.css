@@ -1,0 +1,8 @@
+.addTask {
+    margin: 2em auto;
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    gap: .5em;
+}
+

@@ -1,0 +1,29 @@
+.taskItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1em 0;
+    border: #ccc 1px solid;
+    border-radius: 10px;
+    padding: 1em;
+}
+
+.taskItem button {
+    padding: .5em;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.task_checked {
+    background-color: green;
+}
+
+.task_unchecked {
+    background-color: rgb(255, 145, 0);
+}
+
+.remove_task {
+    background-color: red;
+}
